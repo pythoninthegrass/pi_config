@@ -125,7 +125,7 @@
             "cacheRead": 0,
             "cacheWrite": 0
           },
-          "contextWindow": 262144,
+          "contextWindow": 900000,
           "maxTokens": 8192
         },
         {
