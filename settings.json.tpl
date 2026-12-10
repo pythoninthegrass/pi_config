@@ -5,16 +5,17 @@
   "defaultThinkingLevel": "off",
   "collapseChangelog": true,
   "enableInstallTelemetry": false,
-  "enabledModels": ["github-copilot/claude-opus-4.8", "aperture/local/coding", "aperture/Inkling-2-Mini"],
+  "enabledModels": ["github-copilot/claude-opus-4.8", "aperture/local/coding", "aperture/qwen4-35b-a3b", "aperture/Inkling-2-Mini"],
   "modelThinkingLevels": {
     "github-copilot/claude-opus-4.8": "high",
     "aperture/local/coding": "off",
+    "aperture/qwen4-35b-a3b": "off",
     "aperture/Inkling-2-Mini": "off"
   },
   "subagents": {
     "agentOverrides": {
       "scout": {
-        "model": "aperture/local/coding",
+        "model": "aperture/qwen4-35b-a3b",
         "thinking": "off"
       },
       "worker": {
@@ -22,11 +23,11 @@
         "thinking": "off"
       },
       "reviewer": {
-        "model": "aperture/local/coding",
+        "model": "aperture/qwen4-35b-a3b",
         "thinking": "off"
       },
       "delegate": {
-        "model": "aperture/local/coding",
+        "model": "aperture/qwen4-35b-a3b",
         "thinking": "off"
       }
     }
