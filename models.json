@@ -148,14 +148,11 @@
       ]
     },
     "qwen3-8-flash-next": {
-      "baseUrl": "http://mf.sungrazer-vernier.ts.net:61521/v1",
+      "baseUrl": "http://tr100.sungrazer-vernier.ts.net:61515/v1",
       "api": "openai-completions",
       "apiKey": "unused",
       "compat": {
-        "maxTokensField": "max_tokens",
-        "supportsDeveloperRole": false,
-        "sendSessionAffinityHeaders": true,
-        "sessionAffinityFormat": "openrouter"
+        "maxTokensField": "max_tokens"
       },
       "models": [
         {
